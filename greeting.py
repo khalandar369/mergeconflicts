@@ -1,1 +1,1 @@
-print("welcome to advanced python lab")
+print("welcome to programming lab")
