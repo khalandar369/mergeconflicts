@@ -1,5 +1,5 @@
 product = "Laptop"
-price = 55000
+price = 57500
 
 print(product)
 print("Price:", price)
