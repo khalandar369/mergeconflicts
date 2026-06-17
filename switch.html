@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Switch Example</title>
+    </head>
+    <body align="center">
+        <h2>Experiment - 27 - Identify days,odd/even,positive/negative numbers.</h2>
+        <label for="numberInput">Enter a number</label>
+        <input type="number" id="numberInput" placeholder="Enter a number">
+        <button onclick="checkNumber()">Check</button><br>
+        <p id="result"></p>
+        <p id="result1"></p>
+        <script>
+            function checkNumber(){
+                {
+                    var number=parseInt(document.getElementById("numberInput").value);
+                    var result="";
+                    var result1="";
+                    if (number % 2 !==0){
+                        result1="The number is odd.";
+                    }else{
+                        result1="The number is even.";
+                    }
+                switch(true){
+                    case(number>0):
+                    result="The number is positive.";
+                    break;
+                    case(number<0):
+                    result="The number is negative.";
+                    break;
+                    case(number==0):
+                    result="The number is zero.";
+                    break;
+                    default:
+                        result="Please enter a valid number.";
+                }
+                }
+            }
+        </script>
+</html>
